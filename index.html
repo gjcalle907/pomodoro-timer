@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pomodoro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1 id="mode-label">Enfoque</h1>
+
+    <div class="ring" id="ring">
+      <span id="time">25:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="start-btn" class="primary">Iniciar</button>
+      <button id="reset-btn">Reiniciar</button>
+    </div>
+
+    <div class="modes">
+      <button class="mode-btn active" data-mode="focus" data-minutes="25">Enfoque 25</button>
+      <button class="mode-btn" data-mode="short" data-minutes="5">Descanso 5</button>
+      <button class="mode-btn" data-mode="long" data-minutes="15">Descanso 15</button>
+    </div>
+
+    <p class="sessions">Sesiones completadas hoy: <span id="session-count">0</span> 🍅</p>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
